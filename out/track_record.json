@@ -1,72 +1,72 @@
 {
- "generated_at": "2026-12-03T03:44:22Z",
+ "generated_at": "2026-12-03T08:08:43Z",
  "first_day": "2026-11-17",
- "last_day": "2026-11-27",
+ "last_day": "2026-11-30",
  "all_calls": {
   "model": {
-   "n": 189,
-   "above_200": 11,
-   "above_40": 28,
+   "n": 220,
+   "above_200": 12,
+   "above_40": 31,
    "by_level": {
     "Unlikely": {
-     "n": 142,
+     "n": 161,
      "above_200": 1,
-     "above_40": 8
+     "above_40": 9
     },
     "Possible": {
-     "n": 30,
+     "n": 39,
      "above_200": 4,
-     "above_40": 7
+     "above_40": 8
     },
     "Likely": {
-     "n": 17,
-     "above_200": 6,
-     "above_40": 13
+     "n": 20,
+     "above_200": 7,
+     "above_40": 14
     }
    },
-   "flagged": 47,
-   "caught_above_200": 10,
-   "caught_above_40": 20
+   "flagged": 59,
+   "caught_above_200": 11,
+   "caught_above_40": 22
   }
  },
  "head_to_head": {
   "model": {
-   "n": 171,
+   "n": 197,
    "above_200": 7,
    "above_40": 18,
    "by_level": {
     "Unlikely": {
-     "n": 138,
+     "n": 154,
      "above_200": 1,
      "above_40": 8
     },
     "Possible": {
-     "n": 26,
+     "n": 34,
      "above_200": 4,
      "above_40": 6
     },
     "Likely": {
-     "n": 7,
+     "n": 9,
      "above_200": 2,
      "above_40": 4
     }
    },
-   "flagged": 33,
+   "flagged": 43,
    "caught_above_200": 6,
    "caught_above_40": 10
   },
   "official": {
-   "n": 171,
+   "n": 197,
    "above_200": 7,
    "above_40": 18,
    "by_level": {
     "Unlikely": {
-     "n": 135,
+     "n": 151,
      "above_200": 2,
      "above_40": 10
     },
     "Possible": {
-     "n": 29,
+     "n": 39,
      "above_200": 3,
      "above_40": 5
     },
@@ -76,7 +76,7 @@
      "above_40": 3
     }
    },
-   "flagged": 36,
+   "flagged": 46,
    "caught_above_200": 5,
    "caught_above_40": 8
   }
@@ -1971,6 +1971,316 @@
    "official": "Unlikely",
    "above_200": 0,
    "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "balmoral-baths",
+   "site_name": "Balmoral Baths",
+   "model": "Unlikely",
+   "p200": 0.0093,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "cabarita-beach",
+   "site_name": "Cabarita Beach",
+   "model": "Possible",
+   "p200": 0.0869,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "camp-cove",
+   "site_name": "Camp Cove",
+   "model": "Unlikely",
+   "p200": 0.0074,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "chinamans-beach",
+   "site_name": "Chinamans Beach",
+   "model": "Unlikely",
+   "p200": 0.0232,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "chiswick-baths",
+   "site_name": "Chiswick Baths",
+   "model": "Unlikely",
+   "p200": 0.0214,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "clifton-gardens",
+   "site_name": "Clifton Gardens",
+   "model": "Unlikely",
+   "p200": 0.0092,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "clontarf-pool",
+   "site_name": "Clontarf Pool",
+   "model": "Possible",
+   "p200": 0.048,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "colo-river-park",
+   "site_name": "Colo River Park",
+   "model": "Unlikely",
+   "p200": 0.0391,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "davidson-reserve",
+   "site_name": "Davidson Reserve",
+   "model": "Likely",
+   "p200": 0.303,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "dawn-fraser-pool",
+   "site_name": "Dawn Fraser Pool",
+   "model": "Unlikely",
+   "p200": 0.0336,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "edwards-beach",
+   "site_name": "Edwards Beach",
+   "model": "Unlikely",
+   "p200": 0.0177,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "fairlight-beach",
+   "site_name": "Fairlight Beach",
+   "model": "Unlikely",
+   "p200": 0.0253,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "forty-baskets-pool",
+   "site_name": "Forty Baskets Pool",
+   "model": "Unlikely",
+   "p200": 0.0172,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "greenwich-baths",
+   "site_name": "Greenwich Baths",
+   "model": "Possible",
+   "p200": 0.0435,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "gurney-crescent-baths",
+   "site_name": "Gurney Crescent Baths",
+   "model": "Likely",
+   "p200": 0.2184,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "hayes-street-beach",
+   "site_name": "Hayes Street Beach",
+   "model": "Unlikely",
+   "p200": 0.0272,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "little-manly-cove",
+   "site_name": "Little Manly Cove",
+   "model": "Unlikely",
+   "p200": 0.0329,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "macquarie-park-windsor",
+   "site_name": "Macquarie Park - Windsor",
+   "model": "Possible",
+   "p200": 0.0619,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "manly-cove",
+   "site_name": "Manly Cove",
+   "model": "Unlikely",
+   "p200": 0.0153,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "marrinawi-cove",
+   "site_name": "Marrinawi Cove",
+   "model": "Unlikely",
+   "p200": 0.0237,
+   "official": null,
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "murray-rose-pool",
+   "site_name": "Murray Rose Pool",
+   "model": "Possible",
+   "p200": 0.0494,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "nielsen-park",
+   "site_name": "Nielsen Park",
+   "model": "Unlikely",
+   "p200": 0.0106,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "northbridge-baths",
+   "site_name": "Northbridge Baths",
+   "model": "Possible",
+   "p200": 0.1035,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "parsley-bay",
+   "site_name": "Parsley Bay",
+   "model": "Unlikely",
+   "p200": 0.0284,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "penrith-beach",
+   "site_name": "Penrith Beach",
+   "model": "Unlikely",
+   "p200": 0.0283,
+   "official": null,
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "rose-bay-beach",
+   "site_name": "Rose Bay Beach",
+   "model": "Possible",
+   "p200": 0.0789,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "tambourine-bay",
+   "site_name": "Tambourine Bay",
+   "model": "Possible",
+   "p200": 0.0854,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "watsons-bay",
+   "site_name": "Watsons Bay",
+   "model": "Unlikely",
+   "p200": 0.0219,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "woodford-bay",
+   "site_name": "Woodford Bay",
+   "model": "Unlikely",
+   "p200": 0.0375,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "woolwich-baths",
+   "site_name": "Woolwich Baths",
+   "model": "Possible",
+   "p200": 0.061,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-11-30",
+   "site_key": "yarramundi-reserve",
+   "site_name": "Yarramundi Reserve",
+   "model": "Likely",
+   "p200": 0.408,
+   "official": null,
+   "above_200": 1,
+   "above_40": 1
   }
  ]
 }
