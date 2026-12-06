@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-06T13:53:37Z",
+ "generated_at": "2026-12-06T22:02:20Z",
  "first_day": "2026-11-17",
- "last_day": "2026-12-02",
+ "last_day": "2026-12-03",
  "all_calls": {
   "model": {
-   "n": 240,
+   "n": 283,
    "above_200": 12,
-   "above_40": 31,
+   "above_40": 32,
    "by_level": {
     "Unlikely": {
-     "n": 178,
+     "n": 219,
      "above_200": 1,
-     "above_40": 9
+     "above_40": 10
     },
     "Possible": {
-     "n": 42,
+     "n": 44,
      "above_200": 4,
      "above_40": 8
     },
@@ -24,24 +24,24 @@
      "above_40": 14
     }
    },
-   "flagged": 62,
+   "flagged": 64,
    "caught_above_200": 11,
    "caught_above_40": 22
   }
  },
  "head_to_head": {
   "model": {
-   "n": 217,
+   "n": 257,
    "above_200": 7,
    "above_40": 18,
    "by_level": {
     "Unlikely": {
-     "n": 171,
+     "n": 209,
      "above_200": 1,
      "above_40": 8
     },
     "Possible": {
-     "n": 37,
+     "n": 39,
      "above_200": 4,
      "above_40": 6
     },
@@ -51,22 +51,22 @@
      "above_40": 4
     }
    },
-   "flagged": 46,
+   "flagged": 48,
    "caught_above_200": 6,
    "caught_above_40": 10
   },
   "official": {
-   "n": 217,
+   "n": 257,
    "above_200": 7,
    "above_40": 18,
    "by_level": {
     "Unlikely": {
-     "n": 165,
+     "n": 202,
      "above_200": 2,
      "above_40": 10
     },
     "Possible": {
-     "n": 45,
+     "n": 48,
      "above_200": 3,
      "above_40": 5
     },
@@ -76,7 +76,7 @@
      "above_40": 3
     }
    },
-   "flagged": 52,
+   "flagged": 55,
    "caught_above_200": 5,
    "caught_above_40": 8
   }
@@ -2283,6 +2283,116 @@
    "above_40": 1
   },
   {
+   "date": "2026-12-01",
+   "site_key": "bondi-beach",
+   "site_name": "Bondi Beach",
+   "model": "Unlikely",
+   "p200": 0.019,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-01",
+   "site_key": "bronte-beach",
+   "site_name": "Bronte Beach",
+   "model": "Unlikely",
+   "p200": 0.0156,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-01",
+   "site_key": "clovelly-beach",
+   "site_name": "Clovelly Beach",
+   "model": "Unlikely",
+   "p200": 0.0097,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-01",
+   "site_key": "coogee-beach",
+   "site_name": "Coogee Beach",
+   "model": "Unlikely",
+   "p200": 0.0334,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-01",
+   "site_key": "gordons-bay-east",
+   "site_name": "Gordons Bay (East)",
+   "model": "Unlikely",
+   "p200": 0.0202,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-01",
+   "site_key": "little-bay-beach",
+   "site_name": "Little Bay Beach",
+   "model": "Unlikely",
+   "p200": 0.0253,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-01",
+   "site_key": "malabar-beach",
+   "site_name": "Malabar Beach",
+   "model": "Possible",
+   "p200": 0.0736,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-01",
+   "site_key": "maroubra-beach",
+   "site_name": "Maroubra Beach",
+   "model": "Unlikely",
+   "p200": 0.0163,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-01",
+   "site_key": "south-maroubra-beach",
+   "site_name": "South Maroubra Beach",
+   "model": "Unlikely",
+   "p200": 0.0107,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-01",
+   "site_key": "south-maroubra-rockpool",
+   "site_name": "South Maroubra Rockpool",
+   "model": "Unlikely",
+   "p200": 0.0313,
+   "official": null,
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-01",
+   "site_key": "tamarama-beach",
+   "site_name": "Tamarama Beach",
+   "model": "Unlikely",
+   "p200": 0.0176,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
    "date": "2026-12-02",
    "site_key": "brighton-le-sands-baths",
    "site_name": "Brighton Le Sands Baths",
@@ -2479,6 +2589,326 @@
    "model": "Unlikely",
    "p200": 0.0191,
    "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "avalon-beach",
+   "site_name": "Avalon Beach",
+   "model": "Unlikely",
+   "p200": 0.0011,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "barrenjoey-beach",
+   "site_name": "Barrenjoey Beach",
+   "model": "Unlikely",
+   "p200": 0.0128,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "bayview-baths",
+   "site_name": "Bayview Baths",
+   "model": "Possible",
+   "p200": 0.0413,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "bilarong-reserve",
+   "site_name": "Bilarong Reserve",
+   "model": "Unlikely",
+   "p200": 0.0384,
+   "official": null,
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "bilgola-beach",
+   "site_name": "Bilgola Beach",
+   "model": "Unlikely",
+   "p200": 0.002,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "bungan-beach",
+   "site_name": "Bungan Beach",
+   "model": "Unlikely",
+   "p200": 0.0032,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "clareville-beach",
+   "site_name": "Clareville Beach",
+   "model": "Unlikely",
+   "p200": 0.0031,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "collaroy-beach",
+   "site_name": "Collaroy Beach",
+   "model": "Unlikely",
+   "p200": 0.0043,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "dee-why-beach",
+   "site_name": "Dee Why Beach",
+   "model": "Unlikely",
+   "p200": 0.0052,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "elvina-bay",
+   "site_name": "Elvina Bay",
+   "model": "Unlikely",
+   "p200": 0.0031,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "freshwater-beach",
+   "site_name": "Freshwater Beach",
+   "model": "Unlikely",
+   "p200": 0.0057,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "great-mackerel-beach",
+   "site_name": "Great Mackerel Beach",
+   "model": "Unlikely",
+   "p200": 0.0019,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "long-reef-beach",
+   "site_name": "Long Reef Beach",
+   "model": "Unlikely",
+   "p200": 0.0027,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "mona-vale-beach",
+   "site_name": "Mona Vale Beach",
+   "model": "Unlikely",
+   "p200": 0.0023,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "narrabeen-lagoon-birdwood-park",
+   "site_name": "Narrabeen Lagoon (Birdwood Park)",
+   "model": "Unlikely",
+   "p200": 0.0222,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "newport-beach",
+   "site_name": "Newport Beach",
+   "model": "Unlikely",
+   "p200": 0.0048,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "north-curl-curl-beach",
+   "site_name": "North Curl Curl Beach",
+   "model": "Unlikely",
+   "p200": 0.0037,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "north-narrabeen-beach",
+   "site_name": "North Narrabeen Beach",
+   "model": "Unlikely",
+   "p200": 0.004,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "north-scotland-island",
+   "site_name": "North Scotland Island",
+   "model": "Unlikely",
+   "p200": 0.0034,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "north-steyne-beach",
+   "site_name": "North Steyne Beach",
+   "model": "Unlikely",
+   "p200": 0.0094,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "palm-beach",
+   "site_name": "Palm Beach",
+   "model": "Unlikely",
+   "p200": 0.001,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "paradise-beach-baths",
+   "site_name": "Paradise Beach Baths",
+   "model": "Unlikely",
+   "p200": 0.0036,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "queenscliff-beach",
+   "site_name": "Queenscliff Beach",
+   "model": "Unlikely",
+   "p200": 0.0076,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "shelly-beach-manly",
+   "site_name": "Shelly Beach (Manly)",
+   "model": "Unlikely",
+   "p200": 0.0131,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "south-curl-curl-beach",
+   "site_name": "South Curl Curl Beach",
+   "model": "Unlikely",
+   "p200": 0.0053,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "south-scotland-island",
+   "site_name": "South Scotland Island",
+   "model": "Unlikely",
+   "p200": 0.0024,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "south-steyne-beach",
+   "site_name": "South Steyne Beach",
+   "model": "Unlikely",
+   "p200": 0.0109,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "taylors-point-baths",
+   "site_name": "Taylors Point Baths",
+   "model": "Unlikely",
+   "p200": 0.0028,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "the-basin",
+   "site_name": "The Basin",
+   "model": "Unlikely",
+   "p200": 0.0008,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "turimetta-beach",
+   "site_name": "Turimetta Beach",
+   "model": "Unlikely",
+   "p200": 0.0014,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "warriewood-beach",
+   "site_name": "Warriewood Beach",
+   "model": "Unlikely",
+   "p200": 0.0037,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-03",
+   "site_key": "whale-beach",
+   "site_name": "Whale Beach",
+   "model": "Unlikely",
+   "p200": 0.0014,
+   "official": "Unlikely",
    "above_200": 0,
    "above_40": 0
   }
