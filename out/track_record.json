@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-09T04:05:08Z",
+ "generated_at": "2026-12-09T05:00:45Z",
  "first_day": "2026-11-17",
- "last_day": "2026-12-04",
+ "last_day": "2026-12-07",
  "all_calls": {
   "model": {
-   "n": 321,
+   "n": 332,
    "above_200": 13,
-   "above_40": 35,
+   "above_40": 39,
    "by_level": {
     "Unlikely": {
-     "n": 253,
+     "n": 264,
      "above_200": 1,
-     "above_40": 11
+     "above_40": 15
     },
     "Possible": {
      "n": 45,
@@ -31,14 +31,14 @@
  },
  "head_to_head": {
   "model": {
-   "n": 290,
+   "n": 299,
    "above_200": 7,
-   "above_40": 19,
+   "above_40": 23,
    "by_level": {
     "Unlikely": {
-     "n": 242,
+     "n": 251,
      "above_200": 1,
-     "above_40": 9
+     "above_40": 13
     },
     "Possible": {
      "n": 39,
@@ -56,17 +56,17 @@
    "caught_above_40": 10
   },
   "official": {
-   "n": 290,
+   "n": 299,
    "above_200": 7,
-   "above_40": 19,
+   "above_40": 23,
    "by_level": {
     "Unlikely": {
-     "n": 234,
+     "n": 241,
      "above_200": 2,
-     "above_40": 11
+     "above_40": 15
     },
     "Possible": {
-     "n": 49,
+     "n": 51,
      "above_200": 3,
      "above_40": 5
     },
@@ -76,7 +76,7 @@
      "above_40": 3
     }
    },
-   "flagged": 56,
+   "flagged": 58,
    "caught_above_200": 5,
    "caught_above_40": 8
   }
@@ -3288,6 +3288,116 @@
    "site_name": "Woolwich Baths",
    "model": "Unlikely",
    "p200": 0.0057,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "bondi-beach",
+   "site_name": "Bondi Beach",
+   "model": "Unlikely",
+   "p200": 0.0046,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "bronte-beach",
+   "site_name": "Bronte Beach",
+   "model": "Unlikely",
+   "p200": 0.0086,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "clovelly-beach",
+   "site_name": "Clovelly Beach",
+   "model": "Unlikely",
+   "p200": 0.0027,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "coogee-beach",
+   "site_name": "Coogee Beach",
+   "model": "Unlikely",
+   "p200": 0.0125,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "gordons-bay-east",
+   "site_name": "Gordons Bay (East)",
+   "model": "Unlikely",
+   "p200": 0.0049,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "little-bay-beach",
+   "site_name": "Little Bay Beach",
+   "model": "Unlikely",
+   "p200": 0.0185,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "malabar-beach",
+   "site_name": "Malabar Beach",
+   "model": "Unlikely",
+   "p200": 0.0392,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "maroubra-beach",
+   "site_name": "Maroubra Beach",
+   "model": "Unlikely",
+   "p200": 0.0141,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "south-maroubra-beach",
+   "site_name": "South Maroubra Beach",
+   "model": "Unlikely",
+   "p200": 0.006,
+   "official": null,
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "south-maroubra-rockpool",
+   "site_name": "South Maroubra Rockpool",
+   "model": "Unlikely",
+   "p200": 0.0088,
+   "official": null,
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "tamarama-beach",
+   "site_name": "Tamarama Beach",
+   "model": "Unlikely",
+   "p200": 0.0044,
    "official": "Unlikely",
    "above_200": 0,
    "above_40": 0
