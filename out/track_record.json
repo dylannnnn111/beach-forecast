@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-10T08:13:29Z",
+ "generated_at": "2026-12-10T10:45:39Z",
  "first_day": "2026-11-17",
  "last_day": "2026-12-07",
  "all_calls": {
   "model": {
-   "n": 332,
-   "above_200": 13,
-   "above_40": 39,
+   "n": 336,
+   "above_200": 14,
+   "above_40": 42,
    "by_level": {
     "Unlikely": {
-     "n": 264,
+     "n": 267,
      "above_200": 1,
-     "above_40": 15
+     "above_40": 17
     },
     "Possible": {
-     "n": 45,
-     "above_200": 4,
-     "above_40": 8
+     "n": 46,
+     "above_200": 5,
+     "above_40": 9
     },
     "Likely": {
      "n": 23,
@@ -24,9 +24,9 @@
      "above_40": 16
     }
    },
-   "flagged": 68,
-   "caught_above_200": 12,
-   "caught_above_40": 24
+   "flagged": 69,
+   "caught_above_200": 13,
+   "caught_above_40": 25
   }
  },
  "head_to_head": {
@@ -3324,6 +3324,16 @@
   },
   {
    "date": "2026-12-07",
+   "site_key": "colo-river-park",
+   "site_name": "Colo River Park",
+   "model": "Unlikely",
+   "p200": 0.0207,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-07",
    "site_key": "coogee-beach",
    "site_name": "Coogee Beach",
    "model": "Unlikely",
@@ -3354,6 +3364,16 @@
   },
   {
    "date": "2026-12-07",
+   "site_key": "macquarie-park-windsor",
+   "site_name": "Macquarie Park - Windsor",
+   "model": "Unlikely",
+   "p200": 0.0135,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-07",
    "site_key": "malabar-beach",
    "site_name": "Malabar Beach",
    "model": "Unlikely",
@@ -3369,6 +3389,16 @@
    "model": "Unlikely",
    "p200": 0.0141,
    "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "penrith-beach",
+   "site_name": "Penrith Beach",
+   "model": "Unlikely",
+   "p200": 0.007,
+   "official": null,
    "above_200": 0,
    "above_40": 0
   },
@@ -3401,6 +3431,16 @@
    "official": "Unlikely",
    "above_200": 0,
    "above_40": 0
+  },
+  {
+   "date": "2026-12-07",
+   "site_key": "yarramundi-reserve",
+   "site_name": "Yarramundi Reserve",
+   "model": "Possible",
+   "p200": 0.1283,
+   "official": null,
+   "above_200": 1,
+   "above_40": 1
   }
  ]
 }
