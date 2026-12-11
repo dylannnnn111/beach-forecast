@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-10T19:32:29Z",
+ "generated_at": "2026-12-11T06:07:30Z",
  "first_day": "2026-11-17",
- "last_day": "2026-12-07",
+ "last_day": "2026-12-08",
  "all_calls": {
   "model": {
-   "n": 336,
+   "n": 349,
    "above_200": 14,
-   "above_40": 42,
+   "above_40": 43,
    "by_level": {
     "Unlikely": {
-     "n": 267,
+     "n": 279,
      "above_200": 1,
-     "above_40": 17
+     "above_40": 18
     },
     "Possible": {
-     "n": 46,
+     "n": 47,
      "above_200": 5,
      "above_40": 9
     },
@@ -24,24 +24,24 @@
      "above_40": 16
     }
    },
-   "flagged": 69,
+   "flagged": 70,
    "caught_above_200": 13,
    "caught_above_40": 25
   }
  },
  "head_to_head": {
   "model": {
-   "n": 299,
+   "n": 312,
    "above_200": 7,
-   "above_40": 23,
+   "above_40": 24,
    "by_level": {
     "Unlikely": {
-     "n": 251,
+     "n": 263,
      "above_200": 1,
-     "above_40": 13
+     "above_40": 14
     },
     "Possible": {
-     "n": 39,
+     "n": 40,
      "above_200": 4,
      "above_40": 6
     },
@@ -51,19 +51,19 @@
      "above_40": 4
     }
    },
-   "flagged": 48,
+   "flagged": 49,
    "caught_above_200": 6,
    "caught_above_40": 10
   },
   "official": {
-   "n": 299,
+   "n": 312,
    "above_200": 7,
-   "above_40": 23,
+   "above_40": 24,
    "by_level": {
     "Unlikely": {
-     "n": 241,
+     "n": 254,
      "above_200": 2,
-     "above_40": 15
+     "above_40": 16
     },
     "Possible": {
      "n": 51,
@@ -3441,6 +3441,136 @@
    "official": null,
    "above_200": 1,
    "above_40": 1
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "como-baths",
+   "site_name": "Como Baths",
+   "model": "Unlikely",
+   "p200": 0.0105,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "elouera-beach",
+   "site_name": "Elouera Beach",
+   "model": "Unlikely",
+   "p200": 0.0032,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "gunnamatta-bay-baths",
+   "site_name": "Gunnamatta Bay Baths",
+   "model": "Unlikely",
+   "p200": 0.0055,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "gymea-bay-baths",
+   "site_name": "Gymea Bay Baths",
+   "model": "Possible",
+   "p200": 0.0588,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "horderns-beach",
+   "site_name": "Horderns Beach",
+   "model": "Unlikely",
+   "p200": 0.0069,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "jibbon-beach",
+   "site_name": "Jibbon Beach",
+   "model": "Unlikely",
+   "p200": 0.0038,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "lilli-pilli-baths",
+   "site_name": "Lilli Pilli Baths",
+   "model": "Unlikely",
+   "p200": 0.0055,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "north-cronulla-beach",
+   "site_name": "North Cronulla Beach",
+   "model": "Unlikely",
+   "p200": 0.0035,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "oak-park-beach",
+   "site_name": "Oak Park Beach",
+   "model": "Unlikely",
+   "p200": 0.0017,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "shelly-beach-sutherland",
+   "site_name": "Shelly Beach (Sutherland)",
+   "model": "Unlikely",
+   "p200": 0.0032,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "silver-beach",
+   "site_name": "Silver Beach",
+   "model": "Unlikely",
+   "p200": 0.0052,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "south-cronulla-beach",
+   "site_name": "South Cronulla Beach",
+   "model": "Unlikely",
+   "p200": 0.0091,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-08",
+   "site_key": "wanda-beach",
+   "site_name": "Wanda Beach",
+   "model": "Unlikely",
+   "p200": 0.002,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
   }
  ]
 }
