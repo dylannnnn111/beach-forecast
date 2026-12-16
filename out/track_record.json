@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-16T15:36:22Z",
+ "generated_at": "2026-12-16T23:14:07Z",
  "first_day": "2026-11-17",
- "last_day": "2026-12-11",
+ "last_day": "2026-12-14",
  "all_calls": {
   "model": {
-   "n": 448,
-   "above_200": 16,
-   "above_40": 58,
+   "n": 472,
+   "above_200": 17,
+   "above_40": 60,
    "by_level": {
     "Unlikely": {
-     "n": 368,
+     "n": 391,
      "above_200": 3,
-     "above_40": 28
+     "above_40": 29
     },
     "Possible": {
      "n": 51,
@@ -19,24 +19,24 @@
      "above_40": 10
     },
     "Likely": {
-     "n": 29,
-     "above_200": 8,
-     "above_40": 20
+     "n": 30,
+     "above_200": 9,
+     "above_40": 21
     }
    },
-   "flagged": 80,
-   "caught_above_200": 13,
-   "caught_above_40": 30
+   "flagged": 81,
+   "caught_above_200": 14,
+   "caught_above_40": 31
   }
  },
  "head_to_head": {
   "model": {
-   "n": 399,
+   "n": 419,
    "above_200": 9,
    "above_40": 34,
    "by_level": {
     "Unlikely": {
-     "n": 348,
+     "n": 368,
      "above_200": 3,
      "above_40": 23
     },
@@ -56,17 +56,17 @@
    "caught_above_40": 11
   },
   "official": {
-   "n": 399,
+   "n": 419,
    "above_200": 9,
    "above_40": 34,
    "by_level": {
     "Unlikely": {
-     "n": 333,
+     "n": 351,
      "above_200": 4,
      "above_40": 24
     },
     "Possible": {
-     "n": 58,
+     "n": 60,
      "above_200": 3,
      "above_40": 6
     },
@@ -76,7 +76,7 @@
      "above_40": 4
     }
    },
-   "flagged": 66,
+   "flagged": 68,
    "caught_above_200": 5,
    "caught_above_40": 10
   }
@@ -4560,6 +4560,246 @@
    "p200": 0.2235,
    "official": null,
    "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "brighton-le-sands-baths",
+   "site_name": "Brighton Le Sands Baths",
+   "model": "Unlikely",
+   "p200": 0.0151,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "carss-point-baths",
+   "site_name": "Carss Point Baths",
+   "model": "Unlikely",
+   "p200": 0.0178,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "colo-river-park",
+   "site_name": "Colo River Park",
+   "model": "Unlikely",
+   "p200": 0.0223,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "como-baths",
+   "site_name": "Como Baths",
+   "model": "Unlikely",
+   "p200": 0.0109,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "congwong-bay",
+   "site_name": "Congwong Bay",
+   "model": "Unlikely",
+   "p200": 0.0047,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "dolls-point-baths",
+   "site_name": "Dolls Point Baths",
+   "model": "Unlikely",
+   "p200": 0.0228,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "foreshore-beach",
+   "site_name": "Foreshore Beach",
+   "model": "Unlikely",
+   "p200": 0.0212,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "frenchmans-bay",
+   "site_name": "Frenchmans Bay",
+   "model": "Unlikely",
+   "p200": 0.0198,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "gunnamatta-bay-baths",
+   "site_name": "Gunnamatta Bay Baths",
+   "model": "Unlikely",
+   "p200": 0.0036,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "gymea-bay-baths",
+   "site_name": "Gymea Bay Baths",
+   "model": "Unlikely",
+   "p200": 0.0212,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "horderns-beach",
+   "site_name": "Horderns Beach",
+   "model": "Unlikely",
+   "p200": 0.0042,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "jew-fish-bay-baths",
+   "site_name": "Jew Fish Bay Baths",
+   "model": "Unlikely",
+   "p200": 0.0066,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "jibbon-beach",
+   "site_name": "Jibbon Beach",
+   "model": "Unlikely",
+   "p200": 0.0037,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "kyeemagh-baths",
+   "site_name": "Kyeemagh Baths",
+   "model": "Unlikely",
+   "p200": 0.0083,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "lilli-pilli-baths",
+   "site_name": "Lilli Pilli Baths",
+   "model": "Unlikely",
+   "p200": 0.0029,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "macquarie-park-windsor",
+   "site_name": "Macquarie Park - Windsor",
+   "model": "Unlikely",
+   "p200": 0.0237,
+   "official": null,
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "monterey-baths",
+   "site_name": "Monterey Baths",
+   "model": "Unlikely",
+   "p200": 0.0157,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "oatley-bay-baths",
+   "site_name": "Oatley Bay Baths",
+   "model": "Unlikely",
+   "p200": 0.0072,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "penrith-beach",
+   "site_name": "Penrith Beach",
+   "model": "Unlikely",
+   "p200": 0.0107,
+   "official": null,
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "ramsgate-baths",
+   "site_name": "Ramsgate Baths",
+   "model": "Unlikely",
+   "p200": 0.0077,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "sandringham-baths",
+   "site_name": "Sandringham Baths",
+   "model": "Unlikely",
+   "p200": 0.0025,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "silver-beach",
+   "site_name": "Silver Beach",
+   "model": "Unlikely",
+   "p200": 0.0041,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "yarra-bay",
+   "site_name": "Yarra Bay",
+   "model": "Unlikely",
+   "p200": 0.009,
+   "official": "Possible",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-14",
+   "site_key": "yarramundi-reserve",
+   "site_name": "Yarramundi Reserve",
+   "model": "Likely",
+   "p200": 0.1679,
+   "official": null,
+   "above_200": 1,
    "above_40": 1
   }
  ]
