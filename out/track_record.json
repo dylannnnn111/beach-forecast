@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-21T16:05:27Z",
+ "generated_at": "2026-12-21T23:14:26Z",
  "first_day": "2026-11-17",
  "last_day": "2026-12-18",
  "all_calls": {
   "model": {
-   "n": 555,
-   "above_200": 18,
-   "above_40": 68,
+   "n": 559,
+   "above_200": 19,
+   "above_40": 72,
    "by_level": {
     "Unlikely": {
      "n": 465,
@@ -19,14 +19,14 @@
      "above_40": 11
     },
     "Likely": {
-     "n": 30,
-     "above_200": 9,
-     "above_40": 21
+     "n": 34,
+     "above_200": 10,
+     "above_40": 25
     }
    },
-   "flagged": 90,
-   "caught_above_200": 14,
-   "caught_above_40": 32
+   "flagged": 94,
+   "caught_above_200": 15,
+   "caught_above_40": 36
   }
  },
  "head_to_head": {
@@ -5474,6 +5474,16 @@
   },
   {
    "date": "2026-12-17",
+   "site_key": "megalong-creek",
+   "site_name": "Megalong Creek",
+   "model": "Likely",
+   "p200": 0.286,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-17",
    "site_key": "south-maroubra-beach",
    "site_name": "South Maroubra Beach",
    "model": "Unlikely",
@@ -5501,6 +5511,36 @@
    "official": "Unlikely",
    "above_200": 0,
    "above_40": 0
+  },
+  {
+   "date": "2026-12-17",
+   "site_key": "wentworth-falls-lake-beach",
+   "site_name": "Wentworth Falls Lake - Beach",
+   "model": "Likely",
+   "p200": 0.1709,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-17",
+   "site_key": "wentworth-falls-lake-jetty",
+   "site_name": "Wentworth Falls Lake - Jetty",
+   "model": "Likely",
+   "p200": 0.4159,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-17",
+   "site_key": "yosemite-creek-minnehaha-falls",
+   "site_name": "Yosemite Creek - Minnehaha Falls",
+   "model": "Likely",
+   "p200": 0.3988,
+   "official": null,
+   "above_200": 1,
+   "above_40": 1
   },
   {
    "date": "2026-12-18",
