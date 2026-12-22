@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-22T02:53:04Z",
+ "generated_at": "2026-12-22T06:59:12Z",
  "first_day": "2026-11-17",
- "last_day": "2026-12-18",
+ "last_day": "2026-12-21",
  "all_calls": {
   "model": {
-   "n": 559,
+   "n": 562,
    "above_200": 19,
-   "above_40": 72,
+   "above_40": 74,
    "by_level": {
     "Unlikely": {
      "n": 465,
@@ -14,19 +14,19 @@
      "above_40": 36
     },
     "Possible": {
-     "n": 60,
+     "n": 61,
      "above_200": 5,
      "above_40": 11
     },
     "Likely": {
-     "n": 34,
+     "n": 36,
      "above_200": 10,
-     "above_40": 25
+     "above_40": 27
     }
    },
-   "flagged": 94,
+   "flagged": 97,
    "caught_above_200": 15,
-   "caught_above_40": 36
+   "caught_above_40": 38
   }
  },
  "head_to_head": {
@@ -5671,6 +5671,36 @@
    "official": "Possible",
    "above_200": 0,
    "above_40": 0
+  },
+  {
+   "date": "2026-12-21",
+   "site_key": "wentworth-falls-lake-beach",
+   "site_name": "Wentworth Falls Lake - Beach",
+   "model": "Possible",
+   "p200": 0.1452,
+   "official": null,
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-21",
+   "site_key": "wentworth-falls-lake-jetty",
+   "site_name": "Wentworth Falls Lake - Jetty",
+   "model": "Likely",
+   "p200": 0.4848,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-21",
+   "site_key": "yosemite-creek-minnehaha-falls",
+   "site_name": "Yosemite Creek - Minnehaha Falls",
+   "model": "Likely",
+   "p200": 0.4557,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
   }
  ]
 }
