@@ -518,5 +518,70 @@
   },
   "promoted": true,
   "problems": []
+ },
+ {
+  "run_at": "2026-12-29T03:57:45Z",
+  "rows": 77539,
+  "new_labels_from_log": 738,
+  "rain_hours_added": 5880,
+  "trained_through": "2026-12-24",
+  "recent_year": {
+   "from": "2025-12-25",
+   "to": "2026-12-24",
+   "y200": {
+    "site_history": {
+     "n": 4921,
+     "positives": 227,
+     "base_rate": 0.04612883560251981,
+     "avg_precision": 0.15855625839428397,
+     "brier": 0.041216199793670645,
+     "roc_auc": 0.7551166640701693
+    },
+    "rain_rule": {
+     "n": 4921,
+     "positives": 227,
+     "base_rate": 0.04612883560251981,
+     "avg_precision": 0.18070268449559904,
+     "brier": 0.04105596355646769,
+     "roc_auc": 0.7753613667461883
+    },
+    "model": {
+     "n": 4921,
+     "positives": 227,
+     "base_rate": 0.04612883560251981,
+     "avg_precision": 0.34781974441513724,
+     "brier": 0.035856114980045706,
+     "roc_auc": 0.8745901131634911
+    }
+   },
+   "y40": {
+    "site_history": {
+     "n": 4921,
+     "positives": 737,
+     "base_rate": 0.1497663076610445,
+     "avg_precision": 0.43925698604107477,
+     "brier": 0.1056728508449585,
+     "roc_auc": 0.7624107863256289
+    },
+    "rain_rule": {
+     "n": 4921,
+     "positives": 737,
+     "base_rate": 0.1497663076610445,
+     "avg_precision": 0.3672707725914901,
+     "brier": 0.11416413597163426,
+     "roc_auc": 0.6988993088615674
+    },
+    "model": {
+     "n": 4921,
+     "positives": 737,
+     "base_rate": 0.1497663076610445,
+     "avg_precision": 0.5875092035485748,
+     "brier": 0.08968877199484498,
+     "roc_auc": 0.8562317259521962
+    }
+   }
+  },
+  "promoted": true,
+  "problems": []
  }
 ]
