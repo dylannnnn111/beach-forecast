@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-29T02:19:40Z",
+ "generated_at": "2026-12-29T03:11:32Z",
  "first_day": "2026-11-17",
  "last_day": "2026-12-24",
  "all_calls": {
   "model": {
-   "n": 678,
+   "n": 679,
    "above_200": 24,
    "above_40": 90,
    "by_level": {
     "Unlikely": {
-     "n": 560,
+     "n": 561,
      "above_200": 6,
      "above_40": 46
     },
@@ -31,12 +31,12 @@
  },
  "head_to_head": {
   "model": {
-   "n": 606,
+   "n": 607,
    "above_200": 14,
    "above_40": 56,
    "by_level": {
     "Unlikely": {
-     "n": 529,
+     "n": 530,
      "above_200": 6,
      "above_40": 39
     },
@@ -56,12 +56,12 @@
    "caught_above_40": 17
   },
   "official": {
-   "n": 606,
+   "n": 607,
    "above_200": 14,
    "above_40": 56,
    "by_level": {
     "Unlikely": {
-     "n": 502,
+     "n": 503,
      "above_200": 7,
      "above_40": 39
     },
@@ -6778,6 +6778,16 @@
    "site_name": "Jew Fish Bay Baths",
    "model": "Possible",
    "p200": 0.0485,
+   "official": "Unlikely",
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-24",
+   "site_key": "jibbon-beach",
+   "site_name": "Jibbon Beach",
+   "model": "Unlikely",
+   "p200": 0.0087,
    "official": "Unlikely",
    "above_200": 0,
    "above_40": 0
