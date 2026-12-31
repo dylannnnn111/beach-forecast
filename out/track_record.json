@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-31T01:17:25Z",
+ "generated_at": "2026-12-31T09:49:22Z",
  "first_day": "2026-11-17",
- "last_day": "2026-12-28",
+ "last_day": "2026-12-29",
  "all_calls": {
   "model": {
-   "n": 683,
-   "above_200": 25,
-   "above_40": 93,
+   "n": 687,
+   "above_200": 26,
+   "above_40": 96,
    "by_level": {
     "Unlikely": {
-     "n": 561,
+     "n": 563,
      "above_200": 6,
-     "above_40": 46
+     "above_40": 47
     },
     "Possible": {
-     "n": 78,
+     "n": 79,
      "above_200": 7,
-     "above_40": 15
+     "above_40": 16
     },
     "Likely": {
-     "n": 44,
-     "above_200": 12,
-     "above_40": 32
+     "n": 45,
+     "above_200": 13,
+     "above_40": 33
     }
    },
-   "flagged": 122,
-   "caught_above_200": 19,
-   "caught_above_40": 47
+   "flagged": 124,
+   "caught_above_200": 20,
+   "caught_above_40": 49
   }
  },
  "head_to_head": {
@@ -6910,6 +6910,46 @@
    "p200": 0.4171,
    "official": null,
    "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-29",
+   "site_key": "colo-river-park",
+   "site_name": "Colo River Park",
+   "model": "Possible",
+   "p200": 0.0478,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-29",
+   "site_key": "macquarie-park-windsor",
+   "site_name": "Macquarie Park - Windsor",
+   "model": "Unlikely",
+   "p200": 0.0353,
+   "official": null,
+   "above_200": 0,
+   "above_40": 1
+  },
+  {
+   "date": "2026-12-29",
+   "site_key": "penrith-beach",
+   "site_name": "Penrith Beach",
+   "model": "Unlikely",
+   "p200": 0.0244,
+   "official": null,
+   "above_200": 0,
+   "above_40": 0
+  },
+  {
+   "date": "2026-12-29",
+   "site_key": "yarramundi-reserve",
+   "site_name": "Yarramundi Reserve",
+   "model": "Likely",
+   "p200": 0.2854,
+   "official": null,
+   "above_200": 1,
    "above_40": 1
   }
  ]
